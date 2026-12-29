@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Chandana KN
 
 💻 SDE Intern at Yellow.ai <br>
-🎓 Computer Science Engineering graduate, RRCE Bangalore (2026) <br>
+🎓 Computer Science Engineering graduate <br>
 🌟 I build event-driven backends, full-stack apps, and AI agents.
 
 ---
